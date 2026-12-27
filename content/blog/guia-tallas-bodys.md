@@ -5,7 +5,7 @@ metaDescription: "Aprende a elegir la talla correcta de tu body paso a paso: có
 keyword: "cómo elegir la talla de un body / guía de tallas bodys"
 date: "2026-07-10"
 excerpt: "Paso a paso para tomar tus medidas, leer la tabla de tallas BAMTAE y decidir qué hacer si estás entre dos tallas al comprar un body en línea."
-image: "/products/amelia-plus-1.jpg"
+image: "/products/venus-negro-1.jpg"
 imageAlt: "Body BAMTAE con ajuste moldeador, guía de tallas"
 ctaLabel: "Ver todos los bodys"
 ctaHref: "/es/bodys"

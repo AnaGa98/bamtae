@@ -5,7 +5,7 @@ metaDescription: "Descubre qué ponerte en la Feria de las Flores 2026: outfits 
 keyword: "qué usar en la feria de las flores / outfits feria de las flores"
 date: "2026-07-20"
 excerpt: "Guía práctica look por look para el desfile de silleteros, las verbenas y los eventos de moda: comodidad y estilo para sobrevivir la Feria en Medellín."
-image: "/products/bloom-rojo-1.jpg"
+image: "/products/luxe-amarillo-1.jpg"
 imageAlt: "Look BAMTAE en tonos vivos, ideal para la Feria de las Flores"
 ctaLabel: "Descubre la colección completa"
 ctaHref: "/es/novedades"

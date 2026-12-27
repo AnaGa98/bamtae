@@ -1,0 +1,1600 @@
+{
+  "store": {
+    "name": "BAMTAE",
+    "tagline": "Esenciales elevados para la mujer moderna",
+    "city": "Medellín",
+    "country": "Colombia",
+    "currency": "COP",
+    "whatsapp_principal": "+57 304 575 4727",
+    "whatsapp_principal_link": "573045754727",
+    "whatsapp_secundario": "+57 304 521 2822",
+    "whatsapp_secundario_link": "573045212822",
+    "instagram": "@bamtaeforwomen",
+    "email": "Bamtae@gmail.com",
+    "shipping": {
+      "free_threshold": 500000,
+      "medellin_delivery_days": "1-2 días hábiles",
+      "national_delivery_days": "2-4 días hábiles",
+      "carriers": [
+        "Servientrega",
+        "Interrapidísimo"
+      ]
+    },
+    "payment_methods": {
+      "medellin": [
+        "Contraentrega (efectivo)",
+        "Transferencia (Nequi, Bancolombia)"
+      ],
+      "national": [
+        "Transferencia (Nequi, Bancolombia)"
+      ]
+    },
+    "bank_accounts": {
+      "nequi": "304 575 4727",
+      "bancolombia_ahorros": "91262321083",
+      "titular": "Laura Galeano"
+    },
+    "address": {
+      "street": "Carrera 43B",
+      "neighborhood": "La Gabriela",
+      "city": "Bello",
+      "department": "Antioquia",
+      "country": "Colombia"
+    },
+    "social": {
+      "instagram": "@bamtaeforwomen",
+      "instagram_url": "https://www.instagram.com/bamtaeforwomen/",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61588707071252"
+    }
+  },
+  "categories": [
+    {
+      "slug": "novedades",
+      "name": "Novedades",
+      "description": "Las prendas más recientes de BAMTAE. Bodys, conjuntos y esenciales premium recién llegados, diseñados en Medellín para mujeres que buscan piezas únicas con fit escultural. Envíos a toda Colombia."
+    },
+    {
+      "slug": "bodys",
+      "name": "Bodys",
+      "description": "Bodys premium para mujer diseñados en Medellín. Cortes que esculpen tu silueta con telas suaves y favorecedoras. Bodys de manga larga, manga corta, sin mangas, escote pico, cuello alto y mesh. Envío a toda Colombia."
+    },
+    {
+      "slug": "conjuntos",
+      "name": "Conjuntos",
+      "description": "Conjuntos coordinados BAMTAE: sets de body + falda, body + short, top + pantalón. Looks listos para llevar, perfectos para salidas, eventos o el día a día. Diseñados en Medellín, envíos a toda Colombia."
+    },
+    {
+      "slug": "vestidos",
+      "name": "Vestidos",
+      "description": "Vestidos femeninos BAMTAE con cortes que realzan la figura. Telas premium, fit escultural y diseños versátiles para ocasiones especiales o casual elevado."
+    },
+    {
+      "slug": "blusas",
+      "name": "Blusas",
+      "description": "Blusas femeninas BAMTAE con cortes favorecedores. Telas suaves, escotes elegantes y diseños que combinan con todo tu clóset."
+    },
+    {
+      "slug": "mas-vendidos",
+      "name": "Más Vendidos",
+      "description": "Los favoritos de nuestras clientas. Las prendas que más mujeres en Colombia están eligiendo para sentirse seguras y elegantes."
+    }
+  ],
+  "products": [
+    {
+      "id": "venus",
+      "name": "Venus",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 85000,
+      "compare_at_price": null,
+      "description": "Body escultural de tirantes con detalle ruched que abraza tu silueta. Tela premium con caída elegante.",
+      "colors": [
+        "Negro",
+        "Amarillo",
+        "Blanco",
+        "Café",
+        "Rosado"
+      ],
+      "is_new": false,
+      "is_best_seller": true,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/venus-negro-1.jpg",
+        "/products/venus-amarillo-1.jpg",
+        "/products/venus-blanco-1.jpg",
+        "/products/venus-cafe-1.jpg",
+        "/products/venus-rosado-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 101,
+      "purchase_name": "Anastasia"
+    },
+    {
+      "id": "perla",
+      "name": "Perla",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body de manga corta y cuello alto con botones joya al frente. Un clásico con un detalle especial.",
+      "colors": [
+        "Vinotinto",
+        "Azul",
+        "Café",
+        "Rojo",
+        "Rosado"
+      ],
+      "is_new": false,
+      "is_best_seller": true,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/perla-vinotinto-1.jpg",
+        "/products/perla-azul-1.jpg",
+        "/products/perla-cafe-1.jpg",
+        "/products/perla-cafe-2.jpg",
+        "/products/perla-rojo-1.jpg",
+        "/products/perla-rosado-1.jpg",
+        "/products/perla-rosado-2.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 82,
+      "purchase_name": "Deysi"
+    },
+    {
+      "id": "luisa",
+      "name": "Luisa",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de manga larga en malla transparente con copas fruncidas.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": true,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/luisa-negro-1.jpg",
+        "/products/luisa-negro-2.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Luisa"
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "category": "blusas",
+      "subcategory": "crop top",
+      "price": 85000,
+      "compare_at_price": null,
+      "description": "Crop top tipo bralette con copas y bordes en olán. Perfecto con jeans o falda de tiro alto.",
+      "colors": [
+        "Café",
+        "Amarillo",
+        "Azul",
+        "Negro",
+        "Rojo",
+        "Rosado",
+        "Vinotinto"
+      ],
+      "is_new": false,
+      "is_best_seller": true,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/nova-cafe-1.jpg",
+        "/products/nova-amarillo-1.jpg",
+        "/products/nova-azul-1.jpg",
+        "/products/nova-negro-1.jpg",
+        "/products/nova-rojo-1.jpg",
+        "/products/nova-rosado-1.jpg",
+        "/products/nova-vinotinto-1.jpg"
+      ],
+      "tags": [
+        "crop top",
+        "blusas"
+      ],
+      "rating": 4.8,
+      "reviewCount": 156,
+      "purchase_name": "Croptop"
+    },
+    {
+      "id": "aura",
+      "name": "Aura",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body de manga corta en malla con copas estructuradas y paneles que dibujan la cintura.",
+      "colors": [
+        "Café"
+      ],
+      "is_new": true,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/aura-cafe-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 145,
+      "purchase_name": "Isa"
+    },
+    {
+      "id": "pluma",
+      "name": "Pluma",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de hombros descubiertos con escote corazón fruncido, malla transparente y puños de plumas.",
+      "colors": [
+        "Vinotinto",
+        "Negro"
+      ],
+      "is_new": true,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/pluma-vinotinto-1.jpg",
+        "/products/pluma-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Pluma"
+    },
+    {
+      "id": "short",
+      "name": "Short",
+      "category": "conjuntos",
+      "subcategory": "short",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Short con flecos de plumas, perfecto con un body o blusa de encaje para la noche.",
+      "colors": [
+        "Negro",
+        "Blanco"
+      ],
+      "is_new": true,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/short-negro-1.jpg",
+        "/products/short-blanco-1.jpg"
+      ],
+      "tags": [
+        "short",
+        "conjuntos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Short"
+    },
+    {
+      "id": "galaxy",
+      "name": "Galaxy",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body de manga larga con escote corazón fruncido y abertura frontal. Fit ajustado y tela elástica que estiliza.",
+      "colors": [
+        "Café",
+        "Negro",
+        "Rojo"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/galaxy-cafe-1.jpg",
+        "/products/galaxy-negro-1.jpg",
+        "/products/galaxy-rojo-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 96,
+      "purchase_name": "Estrella manga L"
+    },
+    {
+      "id": "lia",
+      "name": "Lía",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 60000,
+      "compare_at_price": null,
+      "description": "Body de manga corta con escote cruzado y abertura en el busto. Corte favorecedor y tela cómoda para todo el día.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/lia-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 120,
+      "purchase_name": "Sofía"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 55000,
+      "compare_at_price": null,
+      "description": "Body de manga corta con copas en contraste y abertura en el escote. Femenino y favorecedor.",
+      "colors": [
+        "Azul"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/rose-azul-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 161,
+      "purchase_name": "Rosita"
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 45000,
+      "compare_at_price": null,
+      "description": "Body de manga larga en malla con copas fruncidas. Tu básico favorito con un toque sensual.",
+      "colors": [
+        "Rojo"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/daisy-rojo-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 168,
+      "purchase_name": "Elena"
+    },
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 68000,
+      "compare_at_price": null,
+      "description": "Body de manga larga con escote drapeado y aberturas en el busto y la cintura.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/bloom-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 167,
+      "purchase_name": "Emily"
+    },
+    {
+      "id": "nube",
+      "name": "Nube",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body de manga corta en tela satinada con copas estructuradas y panel de malla en el abdomen.",
+      "colors": [
+        "Blanco"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/nube-blanco-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 146,
+      "purchase_name": "Danna"
+    },
+    {
+      "id": "mia",
+      "name": "Mía",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 68000,
+      "compare_at_price": null,
+      "description": "Body de manga larga en malla con escote cruzado y tiras que marcan la silueta.",
+      "colors": [
+        "Café"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/mia-cafe-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 121,
+      "purchase_name": "Sindy"
+    },
+    {
+      "id": "icon",
+      "name": "Icon",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 68000,
+      "compare_at_price": null,
+      "description": "Body asimétrico de un hombro con tiras cruzadas y aberturas en la cintura. Una pieza para destacar.",
+      "colors": [
+        "Amarillo"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/icon-amarillo-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 145,
+      "purchase_name": "Cruzado"
+    },
+    {
+      "id": "soft",
+      "name": "Soft",
+      "category": "bodys",
+      "subcategory": "body manga",
+      "price": 68000,
+      "compare_at_price": null,
+      "description": "Body de manga larga con cuello alto y espalda abierta. Suave, cómodo y con un detalle que sorprende.",
+      "colors": [
+        "Café"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/soft-cafe-1.jpg",
+        "/products/soft-cafe-2.jpg"
+      ],
+      "tags": [
+        "body manga"
+      ],
+      "rating": 4.8,
+      "reviewCount": 164,
+      "purchase_name": "Body de manga"
+    },
+    {
+      "id": "elite",
+      "name": "Élite",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 70000,
+      "compare_at_price": null,
+      "description": "Body de manga larga en malla con cuello alto y copas tipo corsé. Elegante y escultural.",
+      "colors": [
+        "Vinotinto"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/elite-vinotinto-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 97,
+      "purchase_name": "Hermoso k"
+    },
+    {
+      "id": "celeste",
+      "name": "Celeste",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body strapless tipo corsé con cuello halter y varillas que moldean la figura.",
+      "colors": [
+        "Azul"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/celeste-azul-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 84,
+      "purchase_name": "Body ángel"
+    },
+    {
+      "id": "zafira",
+      "name": "Zafira",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body de hombros descubiertos con nudo frontal y mangas cortas. Romántico y favorecedor.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/zafira-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 131,
+      "purchase_name": "Sasha manga corta"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body de manga corta con copas estructuradas y panel de malla transparente en el abdomen.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/aria-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 164,
+      "purchase_name": "Pamela"
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 55000,
+      "compare_at_price": null,
+      "description": "Body asimétrico con abertura en el escote y manga larga en malla en un solo brazo.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/aurora-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 85,
+      "purchase_name": "Magaly"
+    },
+    {
+      "id": "coquette",
+      "name": "Coquette",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body de manga corta con abertura en el busto y detalle de moño. Coqueto y femenino.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/coquette-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 161,
+      "purchase_name": "Moño"
+    },
+    {
+      "id": "naia",
+      "name": "Naia",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body de un solo hombro con abertura en el escote y tela que abraza la silueta.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/naia-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 108,
+      "purchase_name": "Martina"
+    },
+    {
+      "id": "essential",
+      "name": "Essential",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body deportivo con abertura lateral asimétrica. Tu esencial para el día a día.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/essential-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 131,
+      "purchase_name": "Body CK"
+    },
+    {
+      "id": "pure",
+      "name": "Pure",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 55000,
+      "compare_at_price": null,
+      "description": "Body con escote en V profundo y paneles de malla que dibujan la cintura. Sensual y estilizado.",
+      "colors": [
+        "Café",
+        "Rojo"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/pure-cafe-1.jpg",
+        "/products/pure-rojo-1.png"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Ana"
+    },
+    {
+      "id": "diva",
+      "name": "Diva",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body de hombros descubiertos con escote fruncido y mangas largas en malla transparente.",
+      "colors": [
+        "Amarillo",
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/diva-amarillo-1.jpg",
+        "/products/diva-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Sasha"
+    },
+    {
+      "id": "fit",
+      "name": "Fit",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 58000,
+      "compare_at_price": null,
+      "description": "Body sin mangas con copas estructuradas y costuras tipo corsé que moldean la figura.",
+      "colors": [
+        "Amarillo"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/fit-amarillo-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Costillero"
+    },
+    {
+      "id": "glow",
+      "name": "Glow",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 65000,
+      "compare_at_price": null,
+      "description": "Body strapless de escote recto con mangas largas en malla. Delicado y favorecedor.",
+      "colors": [
+        "Amarillo"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/glow-amarillo-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Karina"
+    },
+    {
+      "id": "amanda",
+      "name": "Amanda",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de cuello alto y manga corta con copas en contraste y panel de malla transparente.",
+      "colors": [
+        "Amarillo"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/amanda-amarillo-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Amanda"
+    },
+    {
+      "id": "anny",
+      "name": "Anny",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de manga corta con escote en V y malla transparente en la cintura.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/anny-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Anny"
+    },
+    {
+      "id": "carla",
+      "name": "Carla",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de manga larga con escote cruzado y aberturas laterales que realzan la cintura.",
+      "colors": [
+        "Azul"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/carla-azul-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Carla"
+    },
+    {
+      "id": "julieth",
+      "name": "Julieth",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de manga corta en malla con copas estructuradas y abertura frontal.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/julieth-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Julieth"
+    },
+    {
+      "id": "karina-cos",
+      "name": "Karina Cos.",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de manga larga en malla con copas estructuradas y costuras tipo corsé.",
+      "colors": [
+        "Amarillo"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/karina-cos-amarillo-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Karina Cos."
+    },
+    {
+      "id": "picapiedra",
+      "name": "Picapiedra",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body asimétrico de un hombro con copas estructuradas y malla transparente.",
+      "colors": [
+        "Café"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/picapiedra-cafe-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Picapiedra"
+    },
+    {
+      "id": "roma",
+      "name": "Roma",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de manga larga en malla con escote corazón y abertura central.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/roma-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Roma"
+    },
+    {
+      "id": "salome",
+      "name": "Salomé",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de cuello alto con abertura en el busto y mangas largas en malla.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/salome-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Salomé"
+    },
+    {
+      "id": "yesica",
+      "name": "Yesica",
+      "category": "bodys",
+      "subcategory": "body",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Body de cuello halter con aberturas en el escote y mangas largas en malla.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/yesica-negro-1.jpg"
+      ],
+      "tags": [
+        "body"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Yesica"
+    },
+    {
+      "id": "esmeralda-set",
+      "name": "Esmeralda Set",
+      "category": "conjuntos",
+      "subcategory": "set dúo",
+      "price": 90000,
+      "compare_at_price": null,
+      "description": "Body de hombros descubiertos con copas estructuradas y mangas largas en malla transparente. Dos piezas en una para un look sofisticado.",
+      "colors": [
+        "Amarillo",
+        "Café",
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/esmeralda-set-amarillo-1.jpg",
+        "/products/esmeralda-set-cafe-1.jpg",
+        "/products/esmeralda-set-negro-1.jpg",
+        "/products/esmeralda-set-negro-2.jpg"
+      ],
+      "tags": [
+        "set dúo",
+        "conjuntos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 139,
+      "purchase_name": "Dúo esmeralda"
+    },
+    {
+      "id": "eclipse-set",
+      "name": "Eclipse set",
+      "category": "conjuntos",
+      "subcategory": "conjunto",
+      "price": 90000,
+      "compare_at_price": null,
+      "description": "Conjunto con pieza strapless tipo corsé, abertura en la cintura y acabado liso. Elegante para una noche especial.",
+      "colors": [
+        "Blanco",
+        "Café",
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/eclipse-set-blanco-1.jpg",
+        "/products/eclipse-set-cafe-1.jpg",
+        "/products/eclipse-set-negro-1.jpg"
+      ],
+      "tags": [
+        "conjunto",
+        "conjuntos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Set juliana"
+    },
+    {
+      "id": "conjunto-de-manga",
+      "name": "Conjunto de manga",
+      "category": "conjuntos",
+      "subcategory": "conjunto",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Conjunto de top de manga larga y jogger a juego. Suave, cómodo y listo para salir.",
+      "colors": [
+        "Beige",
+        "Negro",
+        "Rojo"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/conjunto-de-manga-beige-1.jpg",
+        "/products/conjunto-de-manga-beige-2.jpg",
+        "/products/conjunto-de-manga-negro-1.jpg",
+        "/products/conjunto-de-manga-rojo-1.jpg"
+      ],
+      "tags": [
+        "conjunto",
+        "conjuntos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Conjunto de manga"
+    },
+    {
+      "id": "conjunto-siso",
+      "name": "Conjunto Siso",
+      "category": "conjuntos",
+      "subcategory": "conjunto",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Conjunto de top sin mangas y jogger en colores para combinar.",
+      "colors": [
+        "Azul",
+        "Café",
+        "Lila",
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/conjunto-siso-azul-1.jpg",
+        "/products/conjunto-siso-cafe-1.jpg",
+        "/products/conjunto-siso-lila-1.jpg",
+        "/products/conjunto-siso-negro-1.jpg"
+      ],
+      "tags": [
+        "conjunto",
+        "conjuntos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Conjunto Siso"
+    },
+    {
+      "id": "conjunto",
+      "name": "Conjunto",
+      "category": "conjuntos",
+      "subcategory": "conjunto",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Conjunto deportivo de top sin mangas y jogger a juego, cómodo para el día a día.",
+      "colors": [
+        "Azul",
+        "Café",
+        "Gris",
+        "Negro",
+        "Rojo",
+        "Rosado"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/conjunto-azul-1.png",
+        "/products/conjunto-cafe-1.png",
+        "/products/conjunto-gris-1.jpg",
+        "/products/conjunto-gris-2.png",
+        "/products/conjunto-negro-1.jpg",
+        "/products/conjunto-negro-2.png",
+        "/products/conjunto-rojo-1.jpg",
+        "/products/conjunto-rosado-1.jpg",
+        "/products/conjunto-rosado-2.png"
+      ],
+      "tags": [
+        "conjunto",
+        "conjuntos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Conjunto"
+    },
+    {
+      "id": "luxe",
+      "name": "Luxe",
+      "category": "vestidos",
+      "subcategory": "vestido",
+      "price": 68000,
+      "compare_at_price": null,
+      "description": "Vestido halter con escote en V profundo y fruncido que marca la cintura.",
+      "colors": [
+        "Amarillo",
+        "Blanco",
+        "Café",
+        "Negro",
+        "Rojo",
+        "Vinotinto"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/luxe-amarillo-1.jpg",
+        "/products/luxe-blanco-1.jpg",
+        "/products/luxe-blanco-2.jpg",
+        "/products/luxe-cafe-1.jpg",
+        "/products/luxe-negro-1.jpg",
+        "/products/luxe-rojo-1.jpg",
+        "/products/luxe-vinotinto-1.jpg"
+      ],
+      "tags": [
+        "vestido",
+        "vestidos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Vestido Laura"
+    },
+    {
+      "id": "vestido-blonda",
+      "name": "Vestido Blonda",
+      "category": "vestidos",
+      "subcategory": "vestido",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Vestido lencero de tirantes con detalles de encaje (blonda).",
+      "colors": [
+        "Café",
+        "Negro y café",
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/vestido-blonda-cafe-1.jpg",
+        "/products/vestido-blonda-negro-cafe-1.jpg",
+        "/products/vestido-blonda-negro-1.jpg"
+      ],
+      "tags": [
+        "vestido",
+        "vestidos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Vestido Blonda"
+    },
+    {
+      "id": "vestido-lola",
+      "name": "Vestido Lola",
+      "category": "vestidos",
+      "subcategory": "vestido",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Vestido de manga corta con cintura ajustada. Casual, cómodo y favorecedor.",
+      "colors": [
+        "Amarillo",
+        "Azul",
+        "Blanco",
+        "Negro",
+        "Rosado"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/vestido-lola-amarillo-1.jpg",
+        "/products/vestido-lola-azul-1.jpg",
+        "/products/vestido-lola-blanco-1.jpg",
+        "/products/vestido-lola-negro-1.jpg",
+        "/products/vestido-lola-rosado-1.jpg"
+      ],
+      "tags": [
+        "vestido",
+        "vestidos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Vestido Lola"
+    },
+    {
+      "id": "vestido-recogido",
+      "name": "Vestido Recogido",
+      "category": "vestidos",
+      "subcategory": "vestido",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Vestido corto de hombros descubiertos con fruncido y mangas largas en malla.",
+      "colors": [
+        "Amarillo",
+        "Azul",
+        "Blanco",
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/vestido-recogido-amarillo-1.png",
+        "/products/vestido-recogido-azul-1.png",
+        "/products/vestido-recogido-blanco-1.png",
+        "/products/vestido-recogido-negro-1.png"
+      ],
+      "tags": [
+        "vestido",
+        "vestidos"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Vestido Recogido"
+    },
+    {
+      "id": "butterfly",
+      "name": "Butterfly",
+      "category": "blusas",
+      "subcategory": "blusa",
+      "price": 40000,
+      "compare_at_price": null,
+      "description": "Blusa corta de hombros descubiertos con mangas largas, lazo al frente y abertura central.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/butterfly-negro-1.jpg"
+      ],
+      "tags": [
+        "blusa",
+        "blusas"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Mariposa"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "category": "blusas",
+      "subcategory": "busito",
+      "price": 45000,
+      "compare_at_price": null,
+      "description": "Busito corto de hombros descubiertos con mangas en malla. Ideal con jeans de tiro alto.",
+      "colors": [
+        "Amarillo",
+        "Azul",
+        "Blanco",
+        "Café",
+        "Negro",
+        "Rojo",
+        "Rosado"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/olive-amarillo-1.jpg",
+        "/products/olive-azul-1.jpg",
+        "/products/olive-blanco-1.jpg",
+        "/products/olive-cafe-1.jpg",
+        "/products/olive-negro-1.jpg",
+        "/products/olive-rojo-1.jpg",
+        "/products/olive-rosado-1.jpg"
+      ],
+      "tags": [
+        "busito",
+        "blusas"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Jade"
+    },
+    {
+      "id": "hermosa-blusa",
+      "name": "Hermosa blusa",
+      "category": "blusas",
+      "subcategory": "blusa",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Blusa corta de hombros descubiertos con fruncido al frente y mangas largas en malla.",
+      "colors": [
+        "Negro"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/hermosa-blusa-negro-1.jpg"
+      ],
+      "tags": [
+        "blusa",
+        "blusas"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Hermosa blusa"
+    },
+    {
+      "id": "hermoso-crop-top",
+      "name": "Hermoso crop top",
+      "category": "blusas",
+      "subcategory": "crop top",
+      "price": 0,
+      "compare_at_price": null,
+      "description": "Crop top con copas estructuradas y tirantes anchos. Fresco y femenino.",
+      "colors": [
+        "Blanco",
+        "Negro",
+        "Rosado"
+      ],
+      "is_new": false,
+      "is_best_seller": false,
+      "is_on_sale": false,
+      "in_stock": true,
+      "images": [
+        "/products/hermoso-crop-top-blanco-1.jpg",
+        "/products/hermoso-crop-top-negro-1.jpg",
+        "/products/hermoso-crop-top-rosado-1.jpg"
+      ],
+      "tags": [
+        "crop top",
+        "blusas"
+      ],
+      "rating": 4.8,
+      "reviewCount": 0,
+      "purchase_name": "Hermoso crop top"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Valentina G.",
+      "city": "Medellín",
+      "product": "Venus",
+      "rating": 5,
+      "text": "El body Venus es divino, la tela se siente premium y el fit es espectacular. Ya pedí en otros tres colores."
+    },
+    {
+      "name": "Manuela R.",
+      "city": "Bogotá",
+      "product": "Queen Set",
+      "rating": 5,
+      "text": "El Queen Set superó mis expectativas. Llegó rápido a Bogotá y la calidad es de otro nivel. Me lo pongo para todo."
+    },
+    {
+      "name": "Sofía L.",
+      "city": "Cali",
+      "product": "Galaxy",
+      "rating": 5,
+      "text": "Llevo un mes usando el Galaxy y sigue como nuevo. La tela no se transparenta y el fit es muy favorecedor."
+    },
+    {
+      "name": "Camila P.",
+      "city": "Medellín",
+      "product": "Amour",
+      "rating": 5,
+      "text": "El Amour me hizo sentir poderosa. Pedí contraentrega en Medellín y llegó al otro día. Cinco estrellas."
+    },
+    {
+      "name": "Laura M.",
+      "city": "Barranquilla",
+      "product": "Nova",
+      "rating": 5,
+      "text": "El croptop Nova combina con todo. Calidad real, no es como otras tiendas online."
+    }
+  ],
+  "faq": [
+    {
+      "section": "Compra y tallas",
+      "items": [
+        {
+          "q": "¿Cómo sé cuál es mi talla?",
+          "a": "Todo es talla única. Escríbenos por WhatsApp y te ayudamos con las dudas."
+        },
+        {
+          "q": "¿Los bodys se transparentan o marcan?",
+          "a": "Nuestras telas son premium y no se transparentan con el uso normal. Cada ficha de producto indica el nivel de compresión y el tipo de tela."
+        },
+        {
+          "q": "¿El body se enrolla o se sube con el uso?",
+          "a": "Nuestros diseños están pensados para mantenerse en su lugar durante todo el día, incluso en movimiento."
+        }
+      ]
+    },
+    {
+      "section": "Pagos",
+      "items": [
+        {
+          "q": "¿Qué métodos de pago aceptan?",
+          "a": "Aceptamos tarjeta débito, tarjeta crédito, PSE, Nequi y pago contraentrega en ciudades con cobertura."
+        },
+        {
+          "q": "¿Puedo pagar contra entrega?",
+          "a": "Sí, disponible en Medellín y Área Metropolitana. Para el resto del país, el pago se hace en línea antes del envío."
+        },
+        {
+          "q": "¿Es seguro comprar en su página?",
+          "a": "Sí, todos los pagos se procesan por pasarelas seguras certificadas. Nunca solicitamos datos de tu tarjeta por WhatsApp o redes sociales."
+        }
+      ]
+    },
+    {
+      "section": "Envíos",
+      "items": [
+        {
+          "q": "¿Cuánto tarda en llegar mi pedido?",
+          "a": "Entre 1 y 4 días hábiles a toda Colombia."
+        },
+        {
+          "q": "¿Cuánto cuesta el envío?",
+          "a": "Envío gratis en pedidos sobre $500.000. Para pedidos menores, el costo se calcula según destino al finalizar la compra."
+        },
+        {
+          "q": "¿Cómo rastreo mi pedido?",
+          "a": "Te enviamos el número de guía por correo electrónico apenas se despache tu pedido."
+        }
+      ]
+    },
+    {
+      "section": "Cambios y devoluciones",
+      "items": [
+        {
+          "q": "¿Puedo cambiar una prenda si no me quedó bien?",
+          "a": "Sí, tienes 8 días desde que recibes tu pedido para solicitar un cambio, siempre que la prenda esté sin usar y con sus etiquetas."
+        },
+        {
+          "q": "¿Qué es el derecho de retracto?",
+          "a": "Según la ley colombiana, tienes hasta 5 días hábiles después de recibir tu pedido para solicitar la devolución del dinero, sin necesidad de justificar el motivo."
+        },
+        {
+          "q": "¿Cómo solicito un cambio o devolución?",
+          "a": "Escríbenos por WhatsApp con tu número de pedido y te guiamos en el proceso."
+        }
+      ]
+    },
+    {
+      "section": "Producto y cuidado",
+      "items": [
+        {
+          "q": "¿Cómo debo lavar mis prendas?",
+          "a": "Lavado a mano o en máquina con ciclo delicado, agua fría, sin secadora, para conservar la compresión y elasticidad de la tela."
+        }
+      ]
+    },
+    {
+      "section": "Otras preguntas",
+      "items": [
+        {
+          "q": "¿Tienen tienda física?",
+          "a": "Actualmente vendemos solo en línea, con envíos a toda Colombia desde Medellín."
+        },
+        {
+          "q": "¿Cómo los contacto si tengo dudas?",
+          "a": "Por WhatsApp desde el botón flotante en la página, o al +57 304 575 4727."
+        }
+      ]
+    }
+  ]
+}
